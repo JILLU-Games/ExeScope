@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exescope"
+version = "0.1.0"
+description = "A developer-focused Windows executable inspection and extraction UI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["PySide6>=6.8,<7"]
+
+[project.gui-scripts]
+exescope = "exescope.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"exescope.ui" = ["brand/*.png", "brand/*.ico"]
